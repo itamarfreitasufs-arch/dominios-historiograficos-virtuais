@@ -19,4 +19,4 @@ python3 scripts/varredura.py corpus.csv vocabulario.txt --id id_local --pergunta
 
 ## Licença
 
-A definir pelo autor.
+Protocolo e documentação sob CC BY 4.0; `scripts/varredura.py` sob MIT. Veja [LICENSE.md](LICENSE.md).

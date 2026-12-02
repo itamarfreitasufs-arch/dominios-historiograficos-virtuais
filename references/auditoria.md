@@ -31,4 +31,4 @@ Auditoria do protocolo de 18/11/2026 e da transposição para a skill. Leitor ú
 - Não incluído de propósito: caminhos de arquivos, nomes de pastas e endereços privados do autor; a skill não leva corpus nem dados pessoais.
 - Segurança: sem segredos, tokens ou credenciais. O script lê um CSV local e não faz requisições de rede.
 - Pendente de decisão: nome na identificação do relatório (a ferramenta no site pode manter o nome "Domínios historiográficos"). O cabeçalho do protocolo diz "ferramenta Domínios historiográficos"; a skill se chama "Domínios historiográficos virtuais". Se esse for também o nome da ferramenta, o cabeçalho deve mudar.
-- Licença: o repositório não traz licença. Sem ela, vale "todos os direitos reservados". Definir antes de tornar público (por exemplo, CC BY 4.0 para o texto e MIT para o script).
+- Licença: resolvido em 2/12/2026 por decisão do autor: CC BY 4.0 para o texto e MIT para o script (ver `LICENSE.md`).
