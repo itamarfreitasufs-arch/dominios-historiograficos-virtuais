@@ -1,8 +1,12 @@
-# Domínios historiográficos virtuais
+# Domínios historiográficos virtuais | Virtual historiographic domains
 
-Skill para construir e descrever **domínios historiográficos virtuais** a partir de um termo, sobre um corpus de perguntas de pesquisa reconstruídas de teses e dissertações de História.
+Skill para construir e descrever **domínios historiográficos virtuais** a partir de um termo, sobre um corpus de perguntas de pesquisa reconstruídas de teses e dissertações de História. Entrada: um termo e o corpus. Saída: o domínio descrito, com as perguntas candidatas que a varredura encontrou.
 
-Projeto IA Educa. Concepção e decisões metodológicas: Itamar Freitas. Situação: experimental; leitor único; precisão e cobertura não medidas.
+Projeto [IAEduca](https://iaeduca.online/), tarefa "Situar no domínio". Concepção e decisões metodológicas: Itamar Freitas. Situação: experimental. Leitor único; precisão e cobertura ainda não medidas.
+
+## Como usar
+
+Forneça ao assistente o `SKILL.md`, o corpus e o termo. Exemplo: "Use Domínios historiográficos virtuais para descrever o domínio de [termo] neste corpus."
 
 ## Conteúdo
 
@@ -17,6 +21,10 @@ Projeto IA Educa. Concepção e decisões metodológicas: Itamar Freitas. Situa�
 python3 scripts/varredura.py corpus.csv vocabulario.txt --id id_local --pergunta pergunta --ano ano_defesa
 ```
 
-## Licença
+## Limites
 
-A definir pelo autor.
+As perguntas do corpus foram reconstruídas por IA a partir dos resumos e podem conter erros. A varredura gera candidatas, não resultados.
+
+## Autoria e licença
+
+© 2026 Itamar Freitas. Protocolo e documentação sob [CC BY 4.0](LICENSE.md): compartilhar e adaptar é permitido com atribuição e indicação de alterações.
