@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar esta skill, cite-a como abaixo."
+title: "Domínios historiográficos virtuais: skill para construir e descrever domínios a partir de perguntas de pesquisa de teses e dissertações de História"
+type: software
+authors:
+  - family-names: "Freitas"
+    given-names: "Itamar"
+    affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
+version: "0.1"
+license: CC-BY-4.0
+repository-code: "https://github.com/itamarfreitasufs-arch/dominios-historiograficos-virtuais"
+keywords:
+  - historiografia
+  - domínios historiográficos
+  - teses e dissertações
+  - perguntas de pesquisa
+  - modelos de linguagem
+  - skill
