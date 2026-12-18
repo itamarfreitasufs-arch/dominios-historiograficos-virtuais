@@ -13,6 +13,7 @@ Forneça ao assistente o `SKILL.md`, o corpus e o termo. Exemplo: "Use Domínios
 - `SKILL.md`: instruções operacionais.
 - `references/protocolo.md`: protocolo completo (versão de 18/11/2026).
 - `references/auditoria.md`: inconsistências e pendências.
+- `references/fundamentacao.md`: filiação teórica proposta para princípios e categorias, com estatuto e nível de acesso a cada obra.
 - `scripts/varredura.py`: varredura lexical do corpus pelo vocabulário controlado, com contagem por janela e taxa por mil. Só gera candidatas; a triagem é do leitor.
 
 ## Uso do script
